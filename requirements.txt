@@ -1,0 +1,9 @@
+# រដ្ឋា & បុប្ផា AI — Python libraries for ratha_server.py
+# ratha_server.py itself uses only the Python standard library (http.server, json, ssl, threading …).
+# Render / Railway install these automatically:  pip install -r requirements.txt
+
+# 🔊 Khmer human voice backup (km-KH-SreymomNeural / km-KH-PisethNeural)
+edge-tts>=6.1.12
+
+# 📱 QR code in the console — only used on the home PC with --tunnel (harmless on the cloud)
+qrcode>=7.4

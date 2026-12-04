@@ -1,0 +1,12 @@
+# 🔒 never upload keys / private data to GitHub
+ratha_config.json
+ratha_config.json.tmp
+ratha_usage.json
+models_cache.json
+remote_url.txt
+avatars/
+cloudflared
+cloudflared.exe
+__pycache__/
+*.pyc
+.env
